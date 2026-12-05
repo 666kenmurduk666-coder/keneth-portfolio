@@ -2,35 +2,58 @@ import { type Experience } from "@/types/portfolio-types";
 
 export const EXPERIENCES: Experience[] = [
   {
-    title: "Senior Software Engineer",
-    job: "Getweys · Karachi",
-    date: "2023 - Present",
+    title: "Software Developer & AI Content Creator",
+    job: "Cybee Office · Toto Clips (YouTube)",
+    date: "Present",
     contents: [
-      "Designing and delivering scalable web applications using React, Next.js and Node.js.",
-      "Leading cross-functional collaboration and shipping projects ahead of deadlines.",
-      "Contributing to architecture decisions that keep codebases scalable and maintainable.",
-      "Mentoring and upskilling team members, lifting overall productivity and code quality.",
+      "Building Cybee Office, a 3D virtual AI agency in the browser with JavaScript, Node.js and Three.js.",
+      "Creating Roblox stories, Cyborg Cheebee AI studio videos, and custom songs for businesses, events and birthdays on the Toto Clips YouTube channel — 193 videos published.",
+      "Video editing, photography, and on-call videography for content, businesses, events and birthdays.",
+      "Automating content workflows with scripts, APIs and AI tools.",
     ],
   },
   {
-    title: "Junior Team Lead",
-    job: "Digital Graphiks · Karachi",
-    date: "Feb 2023 - Jun 2023",
+    title: "Converge FiberX Agent",
+    job: "NCR · 1-Day Process",
+    date: "2024 - Present",
     contents: [
-      "Led a team of developers to deliver complex projects on time with React, Next.js and Node.js.",
-      "Streamlined workflows and code review standards across teams.",
-      "Debugged and resolved production issues quickly to keep products running smoothly.",
-      "Mentored junior developers and grew the team's overall skillset.",
+      "Helped customers across NCR apply for Converge FiberX internet plans with fast, 1-day processing.",
+      "Guided applicants on available FiberX plans and installation requirements.",
     ],
   },
   {
-    title: "Front-End Developer",
-    job: "Lucid Web Solution · Karachi",
-    date: "Sep 2022 - Feb 2023",
+    title: "Computer Technician",
+    job: "Quezon City, NCR",
+    date: "Present",
     contents: [
-      "Built responsive, accessible UIs that improved user satisfaction.",
-      "Developed dynamic web apps using React, Next.js, JavaScript, HTML and CSS.",
-      "Integrated REST APIs and dynamic data visualisation to enhance interactivity.",
+      "Assembled and troubleshot desktop computers and PC hardware setups.",
+      "Handled PC builds and setups with monitors, speakers and peripherals in Quezon City.",
+    ],
+  },
+  {
+    title: "Lalamove Driver",
+    job: "Sideline · Delivery",
+    date: "Present",
+    contents: [
+      "Delivering items and packages via Lalamove as a sideline, alongside his other work.",
+    ],
+  },
+  {
+    title: "Virtual Assistant",
+    job: "Remotasks · Freelance",
+    date: "Present",
+    contents: [
+      "Currently works remotely through Remotasks, including LiDAR and robotics project tasks.",
+      "Also takes freelance virtual assistant work for Korean clients.",
+    ],
+  },
+  {
+    title: "PisoWiFi Distributor",
+    job: "Novaliches, Quezon City",
+    date: "Previously",
+    contents: [
+      "Distributed and set up PisoWiFi vending units built around a single-board computer.",
+      "Handled PisoWiFi machines in Novaliches, Quezon City.",
     ],
   },
 ];

@@ -1,19 +1,19 @@
 import { type Stat } from "@/types/portfolio-types";
 
-export const HERO_NAME = "Hasnain Irfan";
+export const HERO_NAME = "Keneth Lariosa Macasling";
 
-export const HERO_ROLE = "Senior Software Engineer";
+export const HERO_ROLE = "Software Developer";
 
-export const HERO_LOCATION = "Karachi, Pakistan";
+export const HERO_LOCATION = "Quezon City, Philippines";
 
 export const HERO_TAGLINE =
-  "I architect scalable web & mobile products with React, Next.js and Node.js, turning complex ideas into shipped, revenue-ready software.";
+  "I build web applications and automation tools with JavaScript and Node.js \\u2014 from interactive 3D web experiences to practical backend systems.";
 
-export const FLIP_WORDS = ["Scalable", "Modern", "Reliable"];
+export const FLIP_WORDS = ["Interactive", "Modern", "Reliable"];
 
 export const STATS: Stat[] = [
-  { value: "5+", label: "Years building products" },
-  { value: "20+", label: "Shipped projects" },
-  { value: "1k+", label: "End users served" },
-  { value: "40%", label: "Avg. productivity lift" },
+  { value: "3D", label: "Interactive web experiences" },
+  { value: "Node", label: "JavaScript backends & automation" },
+  { value: "Open", label: "To freelance & contract work" },
+  { value: "QC", label: "Based in Quezon City, PH" },
 ];

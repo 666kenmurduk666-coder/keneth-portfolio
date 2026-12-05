@@ -3,50 +3,51 @@ import { type Service } from "@/types/portfolio-types";
 export const SERVICES: Service[] = [
   {
     id: 1,
-    title: "Web Applications",
+    title: "Web & 3D Applications",
     description:
-      "Production-grade Next.js & React apps that are fast, accessible, SEO-friendly and built to scale.",
-    icon: "/assets/logos/react.svg",
+      "Interactive web applications and 3D web experiences built with JavaScript, Node.js and Three.js.",
+    icon: "/assets/logos/javascript.svg",
     bullets: [
-      "Landing pages & marketing sites",
-      "Dashboards & SaaS platforms",
-      "Server rendering & edge runtime",
+      "Interactive 3D websites & virtual offices",
+      "Web applications & automation tools",
+      "Node.js backends & REST APIs",
     ],
   },
   {
     id: 2,
-    title: "Mobile Apps",
+    title: "Content Creation, Video & Photography",
     description:
-      "Cross-platform mobile apps with React Native + Expo, polished UI and native-grade performance.",
+      "AI-assisted videos, professional video editing and photography for content, businesses and events.",
     icon: "/assets/logos/react.svg",
     bullets: [
-      "iOS & Android from one codebase",
-      "Push notifications & deep links",
-      "Offline-first patterns",
+      "Roblox story videos & AI studio films (Toto Clips)",
+      "Video editing for businesses, events & social media",
+      "Photography & on-call videography for events and birthdays",
+      "Custom songs for businesses, events & birthdays",
     ],
   },
   {
     id: 3,
-    title: "Admin Panels & CMS",
+    title: "Computer Technician Services",
     description:
-      "Powerful internal tools and admin portals with reusable components and role-based access.",
+      "Desktop computer assembly, setup and hardware troubleshooting for home and work setups.",
     icon: "/assets/logos/tailwindcss.svg",
     bullets: [
-      "Bespoke admin dashboards",
-      "Data tables, filters & exports",
-      "Auth, roles & permissions",
+      "PC assembly & hardware setup",
+      "Troubleshooting desktop computers",
+      "Monitors, speakers & peripherals setup",
     ],
   },
   {
     id: 4,
-    title: "APIs & Backends",
+    title: "Internet & PisoWiFi Services",
     description:
-      "Robust Node.js / Express APIs with SQL or MongoDB, cron jobs, and clean integration patterns.",
+      "Internet application assistance across NCR, plus PisoWiFi distribution and setup in Quezon City.",
     icon: "/assets/logos/javascript.svg",
     bullets: [
-      "REST API design & docs",
-      "Database modelling (SQL & NoSQL)",
-      "Background jobs & webhooks",
+      "Converge FiberX application assistance — NCR, 1-day process",
+      "Fiber plan guidance for applicants",
+      "PisoWiFi distribution & machine setup",
     ],
   },
 ];

@@ -2,7 +2,7 @@ import { HERO_LOCATION, HERO_NAME, HERO_ROLE } from "./hero-constants";
 import { CONTACT_EMAIL, MY_SOCIALS } from "./social-constants";
 
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.hasnainirfan.com"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
 ).replace(/\/$/, "");
 
 export const absoluteUrl = (path: string) =>
@@ -13,10 +13,10 @@ export const SITE_NAME = `${HERO_NAME} | ${HERO_ROLE}`;
 export const SITE_TITLE = `${HERO_NAME} | ${HERO_ROLE}`;
 
 export const SITE_DESCRIPTION =
-  "Senior Software Engineer with 5+ years building scalable web and mobile products in React, Next.js and Node.js. Open to freelance and contract work.";
+  "Software Developer in Quezon City, Philippines building web applications, automation tools and interactive 3D web experiences with JavaScript and Node.js. Open to freelance and contract work.";
 
 export const SITE_TAGLINE =
-  "Scalable web & mobile products built with React, Next.js and Node.js.";
+  "Web applications, automation tools and interactive 3D experiences built with JavaScript and Node.js.";
 
 export const OG_IMAGE = "/og.jpg";
 export const OG_IMAGE_ALT = `${HERO_NAME}, ${HERO_ROLE} portfolio`;
@@ -36,26 +36,24 @@ export const GOOGLE_SITE_VERIFICATION =
 
 export const SITE_KEYWORDS = [
   HERO_NAME,
-  "Software Engineer",
-  "Senior Software Engineer",
-  "Full Stack Developer",
-  "Next.js Developer",
-  "React Developer",
-  "React Native Developer",
+  "Software Developer",
+  "Web Developer",
+  "JavaScript Developer",
   "Node.js Developer",
-  "Frontend Developer",
+  "Three.js Developer",
   "Web Developer Portfolio",
   "Freelance Developer",
-  "Hire Software Engineer",
+  "Hire Software Developer",
   HERO_LOCATION,
-  "Pakistan",
+  "Quezon City",
+  "Philippines",
   "Remote Developer",
 ];
 
-export const HOME_TITLE = `${HERO_NAME} | ${HERO_ROLE} & Next.js Developer`;
+export const HOME_TITLE = `${HERO_NAME} | ${HERO_ROLE}`;
 
 export const HOME_DESCRIPTION =
-  "Senior Software Engineer in Karachi building scalable web, mobile and API products with React, Next.js and Node.js. Open to freelance and contract work.";
+  "Software Developer in Quezon City, Philippines building web applications, automation tools and interactive 3D web experiences with JavaScript and Node.js. Open to freelance and contract work.";
 
 export const ADMIN_TITLE = "Contact submissions";
 
@@ -71,7 +69,7 @@ export const SITE_SECTIONS = [
   {
     name: "Home",
     hash: "#home",
-    description: `${HERO_NAME}, ${HERO_ROLE} building scalable web and mobile products.`,
+    description: `${HERO_NAME}, ${HERO_ROLE} building web applications and automation tools.`,
   },
   {
     name: "About",
@@ -82,18 +80,13 @@ export const SITE_SECTIONS = [
     name: "Services",
     hash: "#services",
     description:
-      "Web applications, cross-platform mobile apps, APIs and technical consulting for startups and product teams.",
+      "Web and 3D applications, AI content and YouTube creation, computer technician services, and Converge FiberX / PisoWiFi services.",
   },
   {
     name: "Work",
     hash: "#work",
     description:
-      "Selected projects and case studies built with React, Next.js, React Native and Node.js.",
-  },
-  {
-    name: "Testimonials",
-    hash: "#testimonials",
-    description: `What clients and teammates say about working with ${HERO_NAME}.`,
+      "Selected projects and case studies built with JavaScript, Node.js and Three.js.",
   },
   {
     name: "Contact",

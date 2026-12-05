@@ -25,18 +25,16 @@ export const AboutBio: FC = () => {
         {HERO_NAME} · {HERO_LOCATION}
       </h3>
       <p className="text-base leading-relaxed text-neutral-300 md:text-lg">
-        I&apos;m a Senior Software Engineer with{" "}
-        <span className="font-semibold text-white">5+ years</span> of experience
-        designing and shipping production-grade web and mobile products. I lead
-        with clean code, sharp problem-solving and a deep care for the user
-        experience.
+        I&apos;m a <span className="font-semibold text-white">Software Developer</span>{" "}
+        based in Quezon City, Philippines. I build web applications and
+        automation tools with JavaScript and Node.js — with a focus on
+        interactive and 3D web experiences that people enjoy using.
       </p>
       <p className="mt-4 leading-relaxed text-neutral-400">
-        From <span className="text-white">Front-End Developer</span> to{" "}
-        <span className="text-white">Junior Team Lead</span>, and now{" "}
-        <span className="text-white">Senior Software Engineer at Getweys</span>,
-        I&apos;ve led teams, mentored developers, and contributed to architecture
-        decisions that kept codebases scalable and maintainable.
+        My work includes <span className="text-white">Node.js backends</span>,{" "}
+        <span className="text-white">browser-based interfaces</span>, and{" "}
+        <span className="text-white">automation scripts</span> — with attention
+        to security, testing, and clean, maintainable code.
       </p>
 
       <div className="mt-8 flex flex-wrap gap-3">
