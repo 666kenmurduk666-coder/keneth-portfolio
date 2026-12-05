@@ -152,9 +152,82 @@ body {
 
 .text-gradient {
   background: linear-gradient(135deg, #fff 0%, #b5a8e8 50%, #ea4884 100%);
+  background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+  animation: keneth-shimmer 5s linear infinite;
+}
+
+@keyframes keneth-shimmer {
+  to {
+    background-position: 200% center;
+  }
+}
+
+@keyframes keneth-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes keneth-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.float-slow {
+  animation: keneth-float 4.5s ease-in-out infinite;
+}
+
+.neon-card {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+.neon-card:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow:
+    0 0 30px rgba(51, 194, 204, 0.45),
+    0 0 65px rgba(234, 72, 132, 0.28);
+}
+
+.profile-ring {
+  position: relative;
+  display: inline-block;
+  border-radius: 9999px;
+}
+.profile-ring::before {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border-radius: 9999px;
+  background: conic-gradient(
+    from 0deg,
+    #33c2cc,
+    #7a57db,
+    #ea4884,
+    #ffd166,
+    #33c2cc
+  );
+  animation: keneth-spin 6s linear infinite;
+}
+.profile-ring img {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-slow,
+  .profile-ring::before,
+  .text-gradient {
+    animation: none;
+  }
 }
 
 .glass {
@@ -233,6 +306,31 @@ body {
 .btn-primary > * {
   position: relative;
   z-index: 1;
+}
+.btn-primary::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -80%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(255, 255, 255, 0.55),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+  z-index: 1;
+}
+.btn-primary:hover::before {
+  left: 130%;
+}
+.btn-primary:hover {
+  box-shadow:
+    0 0 25px rgba(234, 72, 132, 0.8),
+    0 15px 35px -10px rgba(234, 72, 132, 0.65);
 }
 
 .btn-ghost {

@@ -10,11 +10,13 @@ import { Experiences } from "@/components/sections/experiences";
 import { Contact } from "@/components/sections/contact";
 import { Footer } from "@/components/sections/footer";
 import { PageLoader } from "@/components/portfolio/page-loader";
+import { ScrollProgress } from "@/components/portfolio/scroll-progress";
 import { GlobeLayer } from "@/components/globe/globe-layer";
 
 export const HomePage: FC = () => (
   <>
     <PageLoader />
+    <ScrollProgress />
     <GlobeLayer />
     <div id="site-content" className="relative z-10 w-full">
       <Navbar />

@@ -57,13 +57,15 @@ export const About: FC = () => {
 
       <div className="mt-10 flex flex-wrap items-start justify-center gap-8">
         <figure className="text-center">
-          <img
-            src="/assets/profile.webp"
-            alt="Keneth Lariosa Macasling"
-            loading="lazy"
-            decoding="async"
-            className="h-56 w-56 rounded-full border border-white/15 object-cover object-top shadow-2xl shadow-black/60"
-          />
+          <span className="profile-ring">
+            <img
+              src="/assets/profile.webp"
+              alt="Keneth Lariosa Macasling"
+              loading="lazy"
+              decoding="async"
+              className="neon-card h-56 w-56 rounded-full border border-white/15 object-cover object-top shadow-2xl shadow-black/60"
+            />
+          </span>
           <figcaption className="mt-3 text-sm text-neutral-400">
             Keneth Lariosa Macasling
           </figcaption>
@@ -74,7 +76,7 @@ export const About: FC = () => {
             alt="Cyborg Cheebee avatar"
             loading="lazy"
             decoding="async"
-            className="h-56 w-56 rounded-3xl border border-white/15 object-cover object-top shadow-2xl shadow-black/60"
+            className="float-slow neon-card h-56 w-56 rounded-3xl border border-white/15 object-cover object-top shadow-2xl shadow-black/60"
           />
           <figcaption className="mt-3 text-sm text-neutral-400">
             Cyborg Cheebee
