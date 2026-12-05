@@ -50,6 +50,28 @@ export const MY_PROJECTS: Project[] = [
   },
   {
     id: 3,
+    title: "CAA Ops Control HUD — Abby Gale Macasling",
+    category: "Admin Dashboard · Attendance System",
+    description:
+      "A proprietary operations system for attendance, tracker reporting, and real-time monitoring of Abby's team.",
+    subDescription: [
+      "Admin HUD with data view and dashboard for attendance and tracker records.",
+      "Controls for upload, save, backup, restore, and attendance admin.",
+      "Distribution and breakdown views for team reporting.",
+      "Authorized access only — protected admin entry.",
+    ],
+    href: "https://abbymc.vercel.app/index.html#ops",
+    logo: "",
+    image: "/projects/abbymc-ops.jpg",
+    accent: "from-coral/40 to-fuchsia/10",
+    tags: [
+      { id: 1, name: "Admin Dashboard", path: "/assets/logos/javascript.svg" },
+      { id: 2, name: "Attendance System", path: "/assets/logos/javascript.svg" },
+      { id: 3, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
+    id: 4,
     title: "Cybee Office — Virtual AI Agency",
     category: "3D Virtual Office · AI Agency",
     description:
@@ -72,7 +94,7 @@ export const MY_PROJECTS: Project[] = [
     ],
   },
   {
-    id: 4,
+    id: 5,
     title: "Toto Clips",
     category: "YouTube · Roblox Stories",
     description:
@@ -93,7 +115,7 @@ export const MY_PROJECTS: Project[] = [
     ],
   },
   {
-    id: 5,
+    id: 6,
     title: 'CYBORG CHEEBEE AI STUDIO "PROJECT TUBIG"',
     category: "AI Video · YouTube",
     description:

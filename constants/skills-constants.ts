@@ -30,4 +30,5 @@ export const SKILL_CHIPS = [
   "Robotics",
   "Portfolio Websites",
   "Attendance Systems",
+  "Admin Dashboards",
 ];

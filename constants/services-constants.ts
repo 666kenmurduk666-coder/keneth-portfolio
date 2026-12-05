@@ -13,6 +13,7 @@ export const SERVICES: Service[] = [
       "Node.js backends & REST APIs",
       "Portfolio websites for creators and businesses",
       "Attendance systems for teams and businesses",
+      "Admin dashboards & control panels for businesses",
     ],
   },
   {
