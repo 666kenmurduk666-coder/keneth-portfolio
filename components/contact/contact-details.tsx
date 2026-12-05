@@ -22,6 +22,13 @@ export const ContactDetails: FC = () => (
       hours.
     </p>
 
+    <p className="mt-5 rounded-2xl border border-white/10 bg-white/[0.04] p-4 leading-relaxed text-neutral-300">
+      <span className="font-semibold text-white">
+        Gusto mo rin ba ng portfolio website?
+      </span>{" "}
+      Gumagawa ako para sa creators at businesses — message mo lang ako dito.
+    </p>
+
     <div className="mt-8 space-y-4">
       <ContactInfoCard
         icon="✉"
