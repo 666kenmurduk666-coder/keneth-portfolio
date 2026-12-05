@@ -108,7 +108,7 @@ export const HeroText: FC = () => {
           className="reveal text-3xl font-semibold text-neutral-300"
           style={delay(0.33)}
         >
-          web & mobile apps.
+          web applications.
         </p>
 
         <div
