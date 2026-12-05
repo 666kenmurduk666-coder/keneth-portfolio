@@ -11,6 +11,7 @@ export const SERVICES: Service[] = [
       "Interactive 3D websites & virtual offices",
       "Web applications & automation tools",
       "Node.js backends & REST APIs",
+      "Portfolio websites for creators and businesses",
     ],
   },
   {

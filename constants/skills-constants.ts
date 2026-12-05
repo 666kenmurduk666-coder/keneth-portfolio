@@ -28,4 +28,5 @@ export const SKILL_CHIPS = [
   "Remotasks",
   "LiDAR",
   "Robotics",
+  "Portfolio Websites",
 ];
